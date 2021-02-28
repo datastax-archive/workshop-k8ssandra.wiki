@@ -1,1 +1,61 @@
-TBD
+## 2. Working with Data
+
+**✅ Step 2a: Deploy the PetClinic app by applying the manifest.**
+
+```
+kubectl apply -f petclinic.yaml
+```
+
+>*📃output*
+```
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> kubectl apply -f petclinic.yaml
+deployment.apps/petclinic-backend created                                                                                                   
+service/petclinic-backend created                                                                                                           
+deployment.apps/petclinic-frontend created                                                                                                  
+service/petclinic-frontend created                                                                                                          
+ingress.networking.k8s.io/petclinic-ingress created 
+```
+We can watch our app come online with the same command we used before. Just like last time use _Ctrl + C_ to exit the watch.
+
+```
+watch kubectl get pods
+```
+
+>*📃output*
+```
+Every 2.0s: kubectl get pods                                           ip-172-31-5-5.eu-central-1.compute.internal: Tue Nov 17 15:28:10 2020
+                                                                                                                                            
+NAME                                                              READY   STATUS      RESTARTS   AGE                                        
+cass-operator-cd9b57568-hcqc6                                     1/1     Running     0          26m                                        
+grafana-deployment-cfc94cf66-n7jk4                                1/1     Running     0          21m                                        
+k8ssandra-cluster-a-grafana-operator-k8ssandra-6466cf94c9-skzrs   1/1     Running     0          23m                                        
+k8ssandra-cluster-a-reaper-k8ssandra-59cb88b674-lh6cx             1/1     Running     0          20m                                        
+k8ssandra-cluster-a-reaper-k8ssandra-schema-2p2tp                 0/1     Completed   4          23m                                        
+k8ssandra-cluster-a-reaper-operator-k8ssandra-56cc9bf47c-9nt2l    1/1     Running     0          23m                                        
+k8ssandra-dc1-default-sts-0                                       2/2     Running     0          23m                                        
+k8ssandra-tools-kube-prome-operator-6d556b76f8-pqbmt              1/1     Running     0          26m                                        
+petclinic-backend-7d47bcc6cc-smmv7                                1/1     Running     0          59s                                        
+petclinic-frontend-75b98f7f8d-x2zgk                               1/1     Running     0          59s                                        
+prometheus-k8ssandra-cluster-a-prometheus-k8ssandra-0             2/2     Running     1          23m                                        
+traefik-7877ff76c9-rcm9n                                          1/1     Running     0          27m                                        
+```
+
+**✅ Step 2b: Using PetClinic**
+
+Navigate to the petclinic link in your cloud instance page to interact with the pet clinic app.  If you have done everything correctly you should see the following.
+
+![images](./Images/home-petclinic.png)
+
+*If you are using your own infrastructure navigate to localhost:8080 to see the UI*
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic1.png)
+
+*Click on the _pet types_ tab at the top of the page.*
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic2.png?raw=true)
+
+*Click the _add_ button and enter a new pet type.*
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic4.png?raw=true)
+
+*Click the _delete_ button next to "bird".*
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic5.png?raw=true)
+
+To see the original app, the Pet Clinic app Github repo is [here](https://github.com/spring-petclinic/spring-petclinic-reactive). But, we have forked our own version for today. 
