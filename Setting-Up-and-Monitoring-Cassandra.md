@@ -1,4 +1,4 @@
-## 1. Setting Up and Monitoring Cassandra
+## 1. Setting Up Cassandra
 
 First things first.  Helm [documentation](https://helm.sh/docs/) is kind of like a high powered package manager for Kubernetes. In order to use the packages for todays workshop we will need to first add the correct repositories for helm to use.
 
