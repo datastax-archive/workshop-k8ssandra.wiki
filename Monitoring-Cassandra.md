@@ -14,16 +14,16 @@ username: admin
 password: secret
 ```
 
-![images](./Images/home-grafana.png)
+![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/home-grafana.png?raw=true)
 
 Locate the panel on the left and pick `Dashboard > Manage`. Then click the ellipsis to show the available dashboards
-![images](./Images/grafana-1.png)
+![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/grafana-1.png)
 
 Cassandra Overview
-![images](./Images/grafana-2.png)
+![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/grafana-2.png)
 
 Cassandra Cluster Condenses
-![images](./Images/grafana-3.png)
+![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/grafana-3.png)
 
 Cassandra Node Metrics
-![images](./Images/grafana-4.png)
+![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/grafana-4.png)
