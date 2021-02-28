@@ -1,1 +1,44 @@
-TBD
+## 4. Running Repairs
+
+Repairs are a critical anti-entropy operation in Cassandra. In the past, there have been many custom solutions to manage them outside of your main Cassandra Installation. In K8ssandra, there is a tool called Reaper that eliminates the need for a custom solution. Just like K8ssandra makes Cassandra setup easy, Reaper makes configuration of repairs even easier.
+
+**✅ Step 4a: Check the cluster’s health**
+
+Navigate to your cloud instance link list and click on reaper.
+
+![images](./Images/home-repear.png)
+
+If you are running this locally then navigate to repair.localhost:8080/webui/
+
+Notice way that the nodes are displayed inside the datacenter for the cluster.
+
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/reaper1.png?raw=true)
+
+The color of the nodes indicates the overall load the nodes are experiencing at the current moment. 
+
+**✅ Step 4b:  Schedule a cluster repair**
+
+On the left hand side, notice the schedule menu option.
+
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/reaper2.png?raw=true)
+
+Click _Schedule_
+
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/reaper3.png?raw=true)
+
+Click _add schedule_ and fill out the details when you are done click the final _add schedule_ to apply the new repair job.  A Cassandra best practice is to have one repair complete per week to prevent zombie data from coming back after a deletion. 
+
+
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/reaper4.png?raw=true)
+
+Notice the new repair added to the list.
+
+**✅ Step 4c:Run a cluster repair**
+
+On the repair job you just configured, click the _Run now_ button.  
+
+![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/reaper5.png?raw=true)
+
+Notice the repair job kicking off.
+
+For more reading on Reaper, visit [this link](https://medium.com/rahasak/orchestrate-repairs-with-cassandra-reaper-26094bdb59f6)
