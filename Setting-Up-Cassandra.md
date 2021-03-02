@@ -1,19 +1,8 @@
 ## 1. Setting Up Cassandra
 
-First things first.  Helm [documentation](https://helm.sh/docs/) is kind of like a high powered package manager for Kubernetes. In order to use the packages for todays workshop we will need to first add the correct repositories for helm to use.
+First things first.  [Helm](https://helm.sh/docs/) is kind of like a high-powered package manager for Kubernetes. In order to use the packages for today's workshop, we will need to first add the correct repositories for helm to use.
 
 We will pull recipies from [https://helm.k8ssandra.io/](https://helm.k8ssandra.io/) where you can find all the documentation.
-
-**✅ Step 1a:Open your image and select the first link to go the shell** 
-
-*Credentials to use the shell*
-
-```yaml
-Username: ec2-user
-password: datastax
-```
-
-![images](./Images/home-shell.png)
 
 **✅ Step 1b: Add the repository to `Helm`** 
 
@@ -152,8 +141,12 @@ prometheus-k8ssandra-cluster-a-prometheus-k8ssandra-0             2/2     Runnin
 traefik-7877ff76c9-hpb97                                          1/1     Running     0          5m5s     
 ```
 
-Notice that `reaper-k8ssandra-schema` will error out the first time but will recover. This is a known "issue", in the current pre-release.
-
 To exit watch use `Ctrl + C`
 
 From this command we will be able to see the pods as they come online.  Notice the steps as they complete. 
+
+## Next Step
+
+## Next Step
+
+Proceed to the [Step II](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Monitoring-Cassandra)
