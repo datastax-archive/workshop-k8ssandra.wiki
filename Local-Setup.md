@@ -26,6 +26,7 @@ git clone https://github.com/datastaxdevs/k8ssandra-workshop
 ```
 cd k8ssandra-workshop
 kind create cluster --config ./kind-config.yaml
+kubectl cluster-info --context kind-kind
 ```
 
 ## Next Step
