@@ -53,3 +53,7 @@ git clone https://github.com/DataStax-Academy/kubecon2020/
 cd kubecon2020
 kind create cluster --image kindest/node:v1.18.2 --config ./kind-config.yaml
 ```
+
+## Next Step
+
+Ready? Good job, let's move on! Proceed to the [Step I](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Setting-Up-Cassandra)
