@@ -14,4 +14,8 @@ Notice that training cloud instances will be available only during the workshop 
 **⚡ IMPORTANT NOTE:**
 Everywhere in this repo you see `<YOURADDRESS>` replace with the URL for the instance you were given or a `localhost` when working locally. 
 
-Let's start! Proceed to the [Step I](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Setting-Up-Cassandra)
+## First Step
+
+* Are you using your own instance? Check out the prerequisites and [install missing software](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Local-Setup) before we start!
+* Using the Cloud Node provided by DataStax? [Connect to the node](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Cloud-Instance) at first!
+* Done with configuration and ready to go? Let's start! Proceed to the [Step I](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Setting-Up-Cassandra)
