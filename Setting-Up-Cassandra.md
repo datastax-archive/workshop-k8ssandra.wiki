@@ -63,7 +63,7 @@ ec2-user@ip-172-31-5-5:
 **✅ Step 5: Install `traefik` with following configuration [traefik.values.yaml](traefik.values.yaml)**
 
 ```bash
-helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
+helm install traefik traefik/traefik -f traefik.values.yaml
 ```
 
 >*📃output*
