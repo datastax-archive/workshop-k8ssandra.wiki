@@ -44,14 +44,14 @@ chmod 700 get_helm.sh
 ## Clone App Repo
 
 ```
-git clone https://github.com/DataStax-Academy/kubecon2020/
+git clone https://github.com/datastaxdevs/k8ssandra-workshop
 ```
 
 
 ## Start Your Kind Cluster
 ```
-cd kubecon2020
-kind create cluster --image kindest/node:v1.18.2 --config ./kind-config.yaml
+cd k8ssandra-workshop
+kind create cluster --config ./kind-config.yaml
 ```
 
 ## Next Step
