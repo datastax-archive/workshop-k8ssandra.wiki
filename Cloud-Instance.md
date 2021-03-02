@@ -11,7 +11,7 @@ password: datastax
 
 `ssh ec2-user@<YOURADDRESS>`
 
-## Web-BAsed
+## Web-Based Connection
 
 Just open the <YOURADDRESS> in a browser and open the first link!
 
