@@ -79,43 +79,21 @@ TEST SUITE: None
 
 **✅ Step 6: Use Helm to Install K8ssandra**
 
-Lets install our Cassandra by running a helm install of K8ssandra. The long install command will be shortened down post release candidate as it will no longer need the ingress config specified. Start tools installation. It can take about 30s without log to install.
+Let's install our Cassandra by running a helm install of K8ssandra.
 
 ```bash
-helm install k8ssandra-cluster-a k8ssandra/k8ssandra
+helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
 ```
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install k8ssandra-tools k8ssandra/k8ssandra
-NAME: k8ssandra-tools                                                                                                                                
-LAST DEPLOYED: Tue Nov 17 15:01:22 2020                                                                                                              
-NAMESPACE: default                                                                                                                                   
-STATUS: deployed                                                                                                                                     
-REVISION: 1                                                                                                                                          
-TEST SUITE: None 
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
+NAME: k8ssandra
+LAST DEPLOYED: Tue Mar  2 20:56:12 2021
+NAMESPACE: default
+STATUS: deployed
+REVISION: 1
 ```
-
-**✅ Step 7: Install a k8ssandra cluster**
-
-```
-helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traefik.enabled=true --set ingress.traefik.repair.host=repair.${ADDRESS} --set ingress.traefik.monitoring.grafana.host=grafana.${ADDRESS} --set ingress.traefik.monitoring.prometheus.host=prometheus.${ADDRESS}
-```
-
->*📃output*
-```
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traefik.enabled=true --set in
-gress.traefik.repair.host=repair.${ADDRESS} --set ingress.traefik.monitoring.grafana.host=grafana.${ADDRESS} --set ingress.traefik.monitoring.prometheus.host
-=prometheus.${ADDRESS}                                                                                                                                       
-NAME: k8ssandra-cluster-a                                                                                                                                    
-LAST DEPLOYED: Tue Nov 17 15:04:56 2020                                                                                                                      
-NAMESPACE: default                                                                                                                                           
-STATUS: deployed                                                                                                                                             
-REVISION: 1                                                                                                                                                  
-TEST SUITE: None  
-```
-
-If you are using your own instances then replace `${ADDRESS}` with `127.0.0.1`
 
 Verify everything is up running.  We need to wait till everything has running or completed status before moving on. It may need up to **3 minutes** 
 
@@ -126,17 +104,15 @@ watch kubectl get pods
 >*📃output*
 ```
 Every 2.0s: kubectl get pods                                                                     ip-172-31-9-15.eu-central-1.compute.internal: Tue Nov 17 14:20:55 2020
-NAME                                                              READY   STATUS      RESTARTS   AGE                                                                   
-cass-operator-cd9b57568-2fck2                                     1/1     Running     0          4m27s                                                                 
-grafana-deployment-cfc94cf66-j8mw5                                1/1     Running     0          116s                                                                  
-k8ssandra-cluster-a-grafana-operator-k8ssandra-6466cf94c9-vv6vl   1/1     Running     0          3m38s                                                                 
-k8ssandra-cluster-a-reaper-k8ssandra-59cb88b674-wmb74             1/1     Running     0          75s                                                                   
-k8ssandra-cluster-a-reaper-k8ssandra-schema-gsl64                 0/1     Completed   4          3m31s                                                                 
-k8ssandra-cluster-a-reaper-operator-k8ssandra-56cc9bf47c-9ghsl    1/1     Running     0          3m38s                                                                 
-k8ssandra-dc1-default-sts-0                                       2/2     Running     0          3m36s                                                                 
-k8ssandra-tools-kube-prome-operator-6d556b76f8-5h54b              1/1     Running     0          4m27s                                                                 
-prometheus-k8ssandra-cluster-a-prometheus-k8ssandra-0             2/2     Running     1          3m38s                                                                 
-traefik-7877ff76c9-hpb97                                          1/1     Running     0          5m5s     
+NAME                                                READY   STATUS     RESTARTS   AGE                                                                   
+k8ssandra-cass-operator-7d5df6d49-kx7gk             1/1     Running    0          83s
+k8ssandra-dc1-default-sts-0                         0/2     Pending    0          65s
+k8ssandra-dc1-stargate-644f7fd75b-t6dht             0/1     Init:0/1   0          83s
+k8ssandra-grafana-5c6d5b8f5f-dzfv7                  2/2     Running    0          83s
+k8ssandra-kube-prometheus-operator-85695ffb-vvhmr   1/1     Running    0          83s
+k8ssandra-reaper-operator-79fd5b4655-p8jc9          1/1     Running    0          83s
+prometheus-k8ssandra-kube-prometheus-prometheus-0   2/2     Running    1          77s
+traefik-746ff9cc4c-tpc56                            1/1     Running    0          72m   
 ```
 
 To exit `watch` use `Ctrl + C`
