@@ -16,3 +16,7 @@ password: datastax
 Just open the <YOURADDRESS> in a browser and open the first link!
 
 ![home-shell](https://github.com/DataStax-Academy/kubecon2020/blob/main//Images/home-shell.png)
+
+## Next Step
+
+Ready? Good job, let's move on! Proceed to the [Step I](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Setting-Up-Cassandra)
