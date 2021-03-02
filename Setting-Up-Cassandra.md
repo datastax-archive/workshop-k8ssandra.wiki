@@ -4,19 +4,19 @@ First things first.  [Helm](https://helm.sh/docs/) is kind of like a high-powere
 
 We will pull recipies from [https://helm.k8ssandra.io/](https://helm.k8ssandra.io/) where you can find all the documentation.
 
-**✅ Step 1b: Add the repository to `Helm`** 
+**✅ Step 1: Add the repository to `Helm`** 
 
 ```bash
-helm repo add k8ssandra https://helm.k8ssandra.io/
+helm repo add k8ssandra https://helm.k8ssandra.io/stable
 ```
 
 *📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo add k8ssandra https://helm.k8ssandra.io/
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo add k8ssandra https://helm.k8ssandra.io/stable
 "k8ssandra" has been added to your repositories      
 ```
 
-**✅ Step 1c: Update `helm`** 
+**✅ Step 2: Update `helm`** 
 
 ```bash
 helm repo update
@@ -30,11 +30,9 @@ Hang tight while we grab the latest from your chart repositories...
 Update Complete. ⎈Happy Helming!⎈                    
 ```
 
-**✅ Step 1d: Add the repository to `Traefik`(leveraging Ingress)** 
+**✅ Step 3: Add the repository to `Traefik`(leveraging Ingress)** 
 
-In Kubernetes, network ports and services are most often handled by an Ingress controller. 
-
-For today's lab, the K8ssandra side of things will be using Traefik.  Let's install that now.
+In Kubernetes, network ports and services are most often handled by an Ingress controller. For today's lab, the K8ssandra side of things will be using Traefik.  Let's install that now.
 
 ```bash
 helm repo add traefik https://helm.traefik.io/traefik
