@@ -119,6 +119,12 @@ To exit `watch` use `Ctrl + C`
 
 From this command, we will be able to see the pods as they come online.  Notice the steps as they complete. 
 
+## Verifying Installation
+
+`kubectl get cassandradatacenters`
+
+`kubectl describe CassandraDataCenter dc1`
+
 ## Next Step
 
 Proceed to the [Step II](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Monitoring-Cassandra)
