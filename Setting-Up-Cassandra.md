@@ -12,7 +12,7 @@ helm repo add k8ssandra https://helm.k8ssandra.io/stable
 
 *📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo add k8ssandra https://helm.k8ssandra.io/stable
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add k8ssandra https://helm.k8ssandra.io/stable
 "k8ssandra" has been added to your repositories      
 ```
 
@@ -24,7 +24,7 @@ helm repo update
 
 *📃output*
 ```
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo update
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
 ...Successfully got an update from the "k8ssandra" chart repository                                                                                              
 Update Complete. ⎈Happy Helming!⎈                    
@@ -40,11 +40,11 @@ helm repo add traefik https://helm.traefik.io/traefik
 
 *📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo add traefik https://helm.traefik.io/traefik
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add traefik https://helm.traefik.io/traefik
 "traefik" has been added to your repositories  
 ```
 
-**✅ Step 1e: Update Helm as before**
+**✅ Step 4: Update Helm as before**
 
 ```bash
 helm repo update
@@ -52,7 +52,7 @@ helm repo update
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm repo update
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
 ...Successfully got an update from the "k8ssandra" chart repository                                                                                              
 ...Successfully got an update from the "traefik" chart repository                                                                                                
@@ -60,7 +60,7 @@ Update Complete. ⎈Happy Helming!⎈
 ec2-user@ip-172-31-5-5:
 ```
 
-**✅ Step 1f: Install `traefik` with following configuration [traefik.values.yaml](traefik.values.yaml)**
+**✅ Step 5: Install `traefik` with following configuration [traefik.values.yaml](traefik.values.yaml)**
 
 ```bash
 helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
@@ -68,7 +68,7 @@ helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
 NAME: traefik                                                                                                                                                    
 LAST DEPLOYED: Tue Nov 17 15:00:53 2020                                                                                                                          
 NAMESPACE: default                                                                                                                                               
@@ -77,7 +77,7 @@ REVISION: 1
 TEST SUITE: None    
 ```
 
-**✅ Step 1g: Use Helm to Install K8ssandra**
+**✅ Step 6: Use Helm to Install K8ssandra**
 
 Lets install our Cassandra by running a helm install of K8ssandra. The long install command will be shortened down post release candidate as it will no longer need the ingress config specified. Start tools installation. It can take about 30s without log to install.
 
@@ -87,7 +87,7 @@ helm install k8ssandra-cluster-a k8ssandra/k8ssandra
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm install k8ssandra-tools k8ssandra/k8ssandra
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install k8ssandra-tools k8ssandra/k8ssandra
 NAME: k8ssandra-tools                                                                                                                                
 LAST DEPLOYED: Tue Nov 17 15:01:22 2020                                                                                                              
 NAMESPACE: default                                                                                                                                   
@@ -96,7 +96,7 @@ REVISION: 1
 TEST SUITE: None 
 ```
 
-**✅ Step 1h: Install a k8ssandra cluster**
+**✅ Step 7: Install a k8ssandra cluster**
 
 ```
 helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traefik.enabled=true --set ingress.traefik.repair.host=repair.${ADDRESS} --set ingress.traefik.monitoring.grafana.host=grafana.${ADDRESS} --set ingress.traefik.monitoring.prometheus.host=prometheus.${ADDRESS}
@@ -104,7 +104,7 @@ helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traef
 
 >*📃output*
 ```
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop-online> helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traefik.enabled=true --set in
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install k8ssandra-cluster-a k8ssandra/k8ssandra-cluster --set ingress.traefik.enabled=true --set in
 gress.traefik.repair.host=repair.${ADDRESS} --set ingress.traefik.monitoring.grafana.host=grafana.${ADDRESS} --set ingress.traefik.monitoring.prometheus.host
 =prometheus.${ADDRESS}                                                                                                                                       
 NAME: k8ssandra-cluster-a                                                                                                                                    
@@ -139,11 +139,9 @@ prometheus-k8ssandra-cluster-a-prometheus-k8ssandra-0             2/2     Runnin
 traefik-7877ff76c9-hpb97                                          1/1     Running     0          5m5s     
 ```
 
-To exit watch use `Ctrl + C`
+To exit `watch` use `Ctrl + C`
 
-From this command we will be able to see the pods as they come online.  Notice the steps as they complete. 
-
-## Next Step
+From this command, we will be able to see the pods as they come online.  Notice the steps as they complete. 
 
 ## Next Step
 
