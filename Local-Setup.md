@@ -1,52 +1,26 @@
-# Install Docker
-Go to the following address 
-https://hub.docker.com/editions/community/docker-ce-desktop-mac/
-Click the button that says get docker and run the install.
+We will need some tools, you may have some of them installed already. Please install missing.
 
-Once the install is finished launch docker
+## Docker
 
-# Install Kind
+We definitely need docker. Please [install](https://docs.docker.com/get-docker/) if missing. 
 
-## mac
-If homebrew is installed simply run 
+## Kind
 
-On Mac
-```
-brew install kind
-brew install kubectl
-```
+We need a kubernetes cluster. If you have one, you are good to go. If you don't have, please [install kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation) so we can have a test environment for you to play with.
 
-On Linux
-```
-curl -LO "https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/linux/amd64/kubectl"
-chmod +x ./kubectl
-mv ./kubectl /usr/local/bin/kubectl
-curl -Lo ./kind https://github.com/kubernetes-sigs/kind/releases/download/v0.9.0/kind-$(uname)-amd64
-chmod +x ./kind
-mv ./kind /usr/local/bin/kind
-```
+## Kubectl
 
-or to install without brew simply 
-```
-curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.9.0/kind-darwin-amd64
-```
-and run the process
+Kubectl is a command-line tool to manage kubernetes. If you have it installed, skip this step, otherwise please proceed with the [official documentation](https://kubernetes.io/docs/tasks/tools/install-kubectl/).
 
-# Install helm
-To install helm 
+## Helm
 
-```
-curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
-chmod 700 get_helm.sh
-./get_helm.sh
-```
+Helm is a "package manager" for kubernetes, used by many kubernetes-based systems. To install it, please follow the [official documentation](https://helm.sh/docs/intro/install/)
 
-## Clone App Repo
+## Clone the Workshop Repository
 
 ```
 git clone https://github.com/datastaxdevs/k8ssandra-workshop
 ```
-
 
 ## Start Your Kind Cluster
 ```
