@@ -1,8 +1,8 @@
-## 4. Running Repairs
+## 6. Running Repairs
 
 Repairs are a critical anti-entropy operation in Cassandra. In the past, there have been many custom solutions to manage them outside of your main Cassandra Installation. In K8ssandra, there is a tool called Reaper that eliminates the need for a custom solution. Just like K8ssandra makes Cassandra setup easy, Reaper makes configuration of repairs even easier.
 
-**✅ Step 4a: Check the cluster’s health**
+**✅ Step 1: Check the cluster’s health**
 
 Navigate to your cloud instance link list and click on reaper.
 
@@ -16,7 +16,7 @@ Notice way that the nodes are displayed inside the datacenter for the cluster.
 
 The color of the nodes indicates the overall load the nodes are experiencing at the current moment. 
 
-**✅ Step 4b:  Schedule a cluster repair**
+**✅ Step 2:  Schedule a cluster repair**
 
 On the left hand side, notice the schedule menu option.
 
@@ -33,7 +33,7 @@ Click _add schedule_ and fill out the details when you are done click the final 
 
 Notice the new repair added to the list.
 
-**✅ Step 4c:Run a cluster repair**
+**✅ Step 3:Run a cluster repair**
 
 On the repair job you just configured, click the _Run now_ button.  
 
