@@ -76,6 +76,10 @@ Retrieve the K8ssandra superuser password:
 
 Output: `PGo8kROUgAJOa8vhjQrE49Lgruw7s32HCPyVvcfVmmACW8oUhfoO9A`
 
+**✅ Step 4: connect using CQLSH.**
+
+`kubectl exec -it k8ssandra-dc1-default-sts-0 -c cassandra -- cqlsh -u k8ssandra-superuser -p <PASSWORD>`
+
 ## Next Step
 
 Proceed to the [Step IV](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Scaling-Up-and-Down)
