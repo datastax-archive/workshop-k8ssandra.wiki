@@ -77,6 +77,10 @@ REVISION: 1
 TEST SUITE: None    
 ```
 
+Check installation with `watch kubectl get pods`. When the pod is ready and running, open the traefik dashboard using URL `http://<YOURADDRESS>:9000/dashboard/`.
+
+![image](https://user-images.githubusercontent.com/1742301/109794961-b3a51f80-7c16-11eb-900f-52f99c7b0b77.png)
+
 **✅ Step 6: Use Helm to Install K8ssandra**
 
 Let's install our Cassandra by running a helm install of K8ssandra.
