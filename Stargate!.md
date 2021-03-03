@@ -3,7 +3,7 @@
 Access K8assandra using the Stargate APIs
 Stargate provides APIs, data types and access methods that bring new capabilities to existing databases. Currently Stargate adds Document, REST and GraphQL APIs for CRUD access to data stored in Apache Cassandra® and there are many more APIs coming soon. Separating compute and storage also has benefits for maximizing resource consumption in cloud environments. When using Stargate with Cassandra, you can offload the request coordination overhead from your storage instances onto Stargate instances which has shown latency improvements in preliminary testing.
 
-**✅ Step 1: Access Stargate**
+**✅ Step 2: Access Stargate**
 
 To access Stargate in k8ssandra, generate a Stargate access token replacing <k8ssandra-username> and <k8ssandra-password> with the values you retrieved in the previous step:
 
