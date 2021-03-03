@@ -83,7 +83,9 @@ Check installation with `watch kubectl get pods`. When the pod is ready and runn
 
 **✅ Step 6: Use Helm to Install K8ssandra**
 
-Let's install our Cassandra by running a helm install of K8ssandra. We will install k8ssandra, using the [configuration file](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/k8ssandra.yaml). Notice there are three places <YOURADDRESS> **to be adjusted** with your environment. Edit the file accordingly.
+Let's install our Cassandra by running a helm install of K8ssandra. We will install k8ssandra, using the [configuration file](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/k8ssandra.yaml). Notice there are three places <YOURADDRESS> to be adjusted with your environment. 
+
+**Edit the file accordingly!** (Replace `<YOURADDRESS>` with the URL you are using). After that, install k8ssandra:
 
 ```bash
 helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
