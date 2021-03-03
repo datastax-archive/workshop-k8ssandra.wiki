@@ -1,4 +1,4 @@
-## 2. Working with Data
+## 3. Working with Data
 
 **✅ Step 1: Deploy the PetClinic app by applying the manifest.**
 
