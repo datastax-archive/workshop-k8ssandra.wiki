@@ -23,10 +23,12 @@ Notice output `size: 1`.
 
 This is the current number of cassandra nodes.  Next, we are going to scale up to three nodes. 
 
-While there are a few ways to make this change with Helm, we will use a single line command that doesn't require any edits to files. 
+While there are a few ways to make this change with Helm, we will edit a file as it's recommended way with k8s environment. 
+
+**Edit the file** `k8ssandra.yaml` and set the cluster size to `3`. Apply the changes.
 
 ```
-helm upgrade k8ssandra k8ssandra/k8ssandra --set k8ssandra.size=3 --reuse-values
+helm upgrade k8ssandra k8ssandra/k8ssandra -f k8ssandra.yaml
 ```
 
 Check the size again, it should be `size: 3` now
@@ -46,8 +48,10 @@ Historically, one of the most difficult operations with Cassandra has been to sc
 
 With K8ssandra's dynamic elasticity, it is now just as easy as scaling up.  Let's try it!
 
+**Edit the file** `k8ssandra.yaml` and set the cluster size to `1`. Apply the changes.
+
 ```
-helm upgrade k8ssandra k8ssandra/k8ssandra --set k8ssandra.size=1 --reuse-values
+helm upgrade k8ssandra k8ssandra/k8ssandra -f k8ssandra.yaml
 ```
 
 Check the size again, it should be back to `size: 1` now.
