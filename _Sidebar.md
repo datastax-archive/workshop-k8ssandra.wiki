@@ -4,4 +4,3 @@
 4. [Scaling Up and Down](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Scaling-Up-and-Down)
 5. [Stargate!](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Stargate!)
 6. [Running Repairs](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Running-Repairs)
-7. [Backups](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Backups)
