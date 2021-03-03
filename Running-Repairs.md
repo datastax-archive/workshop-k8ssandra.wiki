@@ -4,11 +4,11 @@ Repairs are a critical anti-entropy operation in Cassandra. In the past, there h
 
 **✅ Step 1: Check the cluster’s health**
 
-Navigate to your cloud instance link list and click on reaper.
+Navigate to your cloud instance link list and click on reaper or use the `http://repair.<YOURADDRESS>:8080/webui/` link
 
 ![images](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/home-repear.png)
 
-If you are running this locally then navigate to repair.localhost:8080/webui/
+If you are running this locally then navigate to `repair.localhost:8080/webui/`
 
 Notice way that the nodes are displayed inside the datacenter for the cluster.
 
