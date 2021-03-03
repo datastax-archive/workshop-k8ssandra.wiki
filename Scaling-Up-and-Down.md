@@ -26,7 +26,7 @@ This is the current number of cassandra nodes.  Next, we are going to scale up t
 While there are a few ways to make this change with Helm, we will use a single line command that doesn't require any edits to files. 
 
 ```
-helm upgrade k8ssandra k8ssandra/k8ssandra --set size=3
+helm upgrade k8ssandra k8ssandra/k8ssandra --set k8ssandra.size=3 --reuse-values
 ```
 
 Check the size again, it should be `size: 3` now
@@ -47,7 +47,7 @@ Historically, one of the most difficult operations with Cassandra has been to sc
 With K8ssandra's dynamic elasticity, it is now just as easy as scaling up.  Let's try it!
 
 ```
-helm upgrade k8ssandra k8ssandra/k8ssandra --set size=1
+helm upgrade k8ssandra k8ssandra/k8ssandra --set k8ssandra.size=1 --reuse-values
 ```
 
 Check the size again, it should be back to `size: 1` now.
