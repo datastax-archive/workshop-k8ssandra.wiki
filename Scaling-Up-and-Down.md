@@ -1,6 +1,6 @@
-## 3. Scaling Up and Down
+## 4. Scaling Up and Down
 
-**✅ Step 3a: Get current running config.**
+**✅ Step 1: Get current running config.**
 
 For many basic config options, you can change values in the `values.yaml` file.  Next, we will scale our cluster using this method.
 
@@ -12,7 +12,7 @@ helm get manifest k8ssandra-cluster-a
 
 Notice how each of the yaml files that make up the deployment is displayed here and there is a bunch... Yeah Kubernetes is just an OCEAN of YAML. 
 
-**✅ Step 3b: Scale the cluster up.**
+**✅ Step 2: Scale the cluster up.**
 
 We can use the linux tool `grep` to filter the output to find specific values. To find the current number of Cassandra nodes we run the following command.
 ```
@@ -34,7 +34,7 @@ Check the size again, it should be `size: 3` now
 helm get manifest k8ssandra-cluster-a | grep size -m 1
 ```
 
-**✅ Step 3c: Scale the cluster down**
+**✅ Step 3: Scale the cluster down**
 
 Historically, one of the most difficult operations with Cassandra has been to scale down a cluster.  
 
@@ -48,3 +48,7 @@ Check the size again, it should be back to `size: 1` now.
 ```
 helm get manifest k8ssandra-cluster-a | grep size -m 1
 ```
+
+## Next Step
+
+Proceed to the [Step V](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Stargate!)
