@@ -16,7 +16,7 @@ Notice how each of the yaml files that make up the deployment is displayed here 
 
 We can use the linux tool `grep` to filter the output to find specific values. To find the current number of Cassandra nodes we run the following command.
 ```
-helm get manifest k8ssandra | grep size -m 1
+helm get manifest k8ssandra | grep size
 ``` 
 
 Notice output `size: 1`.  
@@ -31,7 +31,7 @@ helm upgrade k8ssandra k8ssandra/k8ssandra --set size=3
 
 Check the size again, it should be `size: 3` now
 ```
-helm get manifest k8ssandra | grep size -m 1
+helm get manifest k8ssandra | grep size
 ```
 
 **✅ Step 3: Scale the cluster down**
