@@ -68,7 +68,7 @@ helm install traefik traefik/traefik -f traefik.yaml
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik --create-namespace -f traefik.values.yaml
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik -f traefik.values.yaml
 NAME: traefik                                                                                                                                                    
 LAST DEPLOYED: Tue Nov 17 15:00:53 2020                                                                                                                          
 NAMESPACE: default                                                                                                                                               
