@@ -4,7 +4,7 @@
 
 Modern applications and systems require that you can monitor them. K8ssandra is no different and to that end provides us with built-in Grafana and Prometheus.
 
-To find the UI for Grafana and Prometheus use the links page in your instance and click on the corresponding Grafana and Prometheus. If running on a local kind cluster navigate to `prometheus.localhost:8080` and `grafana.localhost:8080` 
+To find the UI for Grafana and Prometheus use the links page in your instance and click on the corresponding Grafana and Prometheus. If running on a local kind cluster navigate to `<YOURADDRESS>:8080/prometheus/` and `<YOURADDRESS>:8080/grafana/` 
 
 *For Grafana the credentials are:*
 ```yaml
