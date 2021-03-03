@@ -68,7 +68,7 @@ helm install traefik traefik/traefik -f traefik.yaml
 
 >*📃output*
 ```bash
-ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik -f traefik.values.yaml
+ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik -f traefik.yaml
 NAME: traefik                                                                                                                                                    
 LAST DEPLOYED: Tue Nov 17 15:00:53 2020                                                                                                                          
 NAMESPACE: default                                                                                                                                               
@@ -83,7 +83,7 @@ Check installation with `watch kubectl get pods`. When the pod is ready and runn
 
 **✅ Step 6: Use Helm to Install K8ssandra**
 
-Let's install our Cassandra by running a helm install of K8ssandra.
+Let's install our Cassandra by running a helm install of K8ssandra. We will install k8ssandra, using the [configuration file](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/k8ssandra.yaml). Notice there are three places <YOURADDRESS> **to be adjusted** with your environment. Edit the file accordingly.
 
 ```bash
 helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
