@@ -1,6 +1,6 @@
 ## 2. Working with Data
 
-**✅ Step 2a: Deploy the PetClinic app by applying the manifest.**
+**✅ Step 1: Deploy the PetClinic app by applying the manifest.**
 
 ```
 kubectl apply -f petclinic.yaml
@@ -40,22 +40,22 @@ prometheus-k8ssandra-cluster-a-prometheus-k8ssandra-0             2/2     Runnin
 traefik-7877ff76c9-rcm9n                                          1/1     Running     0          27m                                        
 ```
 
-**✅ Step 2b: Using PetClinic**
+**✅ Step 2: Using PetClinic**
 
 Navigate to the petclinic link in your cloud instance page to interact with the pet clinic app.  If you have done everything correctly you should see the following.
 
-![images](./Images/home-petclinic.png)
+![images](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/home-petclinic.png)
 
 *If you are using your own infrastructure navigate to localhost:8080 to see the UI*
-![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic1.png)
+![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic1.png)
 
 *Click on the _pet types_ tab at the top of the page.*
-![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic2.png?raw=true)
+![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic2.png?raw=true)
 
 *Click the _add_ button and enter a new pet type.*
-![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic4.png?raw=true)
+![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic4.png?raw=true)
 
 *Click the _delete_ button next to "bird".*
-![OK](https://github.com/DataStax-Academy/kubecon2020/blob/main/Images/petclinic5.png?raw=true)
+![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic5.png?raw=true)
 
 To see the original app, the Pet Clinic app Github repo is [here](https://github.com/spring-petclinic/spring-petclinic-reactive). But, we have forked our own version for today. 
