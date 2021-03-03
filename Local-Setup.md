@@ -25,7 +25,7 @@ git clone https://github.com/datastaxdevs/k8ssandra-workshop
 ## Start Your Kind Cluster
 ```
 cd k8ssandra-workshop
-kind create cluster --config ./kind-config.yaml --image kindest/node:v1.18.2
+kind create cluster --config ./kind.yaml --image kindest/node:v1.18.2
 kubectl cluster-info --context kind-kind
 ```
 
