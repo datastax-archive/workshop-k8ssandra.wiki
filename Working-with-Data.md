@@ -59,3 +59,7 @@ Navigate to the petclinic link in your cloud instance page to interact with the 
 ![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic5.png?raw=true)
 
 To see the original app, the Pet Clinic app Github repo is [here](https://github.com/spring-petclinic/spring-petclinic-reactive). But, we have forked our own version for today. 
+
+## Next Step
+
+Proceed to the [Step IV](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Scaling-Up-and-Down)
