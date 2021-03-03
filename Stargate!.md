@@ -8,7 +8,7 @@ Stargate provides APIs, data types and access methods that bring new capabilitie
 To access Stargate in k8ssandra, generate a Stargate access token replacing <k8ssandra-username> and <k8ssandra-password> with the values you retrieved in the previous step:
 
 ```
-curl -L -X POST 'http://<YOURADDRESS>:8081/v1/auth' -H 'Content-Type: application/json' --data-raw '{"username": "<k8ssandra-username>", "password": "<k8ssandra-password>"}'
+curl -L -X POST 'http://<YOURADDRESS>:8081/v1/auth' -H 'Content-Type: application/json' --data-raw '{"username": "k8ssandra-superuser", "password": "<k8ssandra-password>"}'
 ```
 
 *📃 output*
