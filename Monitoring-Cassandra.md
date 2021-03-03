@@ -25,3 +25,7 @@ Cassandra Cluster Condenses
 
 Cassandra Node Metrics
 ![images](https://raw.githubusercontent.com/datastaxdevs/k8ssandra-workshop/main/Images/grafana-4.png)
+
+## Next Step
+
+Proceed to the [Step III](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Working-with-Data)
