@@ -60,6 +60,22 @@ Navigate to the petclinic link in your cloud instance page to interact with the 
 
 To see the original app, the Pet Clinic app Github repo is [here](https://github.com/spring-petclinic/spring-petclinic-reactive). But, we have forked our own version for today. 
 
+**✅ Step 3: Retrieve K8ssandra superuser credentials.**
+
+You’ll need the K8ssandra superuser name and password in order to access Cassandra utilities and do things.
+
+Retrieve the K8ssandra superuser name:
+
+`kubectl get secret k8ssandra-superuser -o jsonpath="{.data.username}" | base64 --decode ; echo`
+
+Output: `k8ssandra-superuser`
+
+Retrieve the K8ssandra superuser password:
+
+`kubectl get secret k8ssandra-superuser -o jsonpath="{.data.password}" | base64 --decode ; echo`
+
+Output: `PGo8kROUgAJOa8vhjQrE49Lgruw7s32HCPyVvcfVmmACW8oUhfoO9A`
+
 ## Next Step
 
 Proceed to the [Step IV](https://github.com/datastaxdevs/k8ssandra-workshop/wiki/Scaling-Up-and-Down)
