@@ -34,6 +34,12 @@ Check the size again, it should be `size: 3` now
 helm get manifest k8ssandra | grep size
 ```
 
+Watch the changes live:
+
+```
+watch kubectl get pods
+```
+
 **✅ Step 3: Scale the cluster down**
 
 Historically, one of the most difficult operations with Cassandra has been to scale down a cluster.  
