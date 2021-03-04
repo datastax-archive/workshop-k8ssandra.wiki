@@ -1,6 +1,6 @@
 Learn k8ssandra in three steps!
 
-1. Watch [the workshop](https://youtu.be/riKDcNh7V8k) on youtube
+1. Watch [the workshop](https://www.youtube.com/watch?v=GddqfK8JubA) on youtube
 2. Do the practice steps      **<-- YOU ARE HERE**
 3. Ask you questions ([chat](https://bit.ly/cassandra-workshop) or [forum](https://community.datastax.com))
 
