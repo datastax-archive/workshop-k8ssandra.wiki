@@ -1,5 +1,7 @@
 ## 3. Working with Data
 
+There are two main ways to communicate with Cassandra: API, and CQLSH. In this part, we will use both! Let's start with an application first:
+
 **✅ Step 1: Deploy the PetClinic app by applying the manifest.**
 
 ```
