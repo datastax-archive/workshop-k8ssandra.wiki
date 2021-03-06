@@ -10,7 +10,7 @@ We will pull recipies from [https://helm.k8ssandra.io/](https://helm.k8ssandra.i
 helm repo add k8ssandra https://helm.k8ssandra.io/stable
 ```
 
-*📃output*
+*📃 Output*
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add k8ssandra https://helm.k8ssandra.io/stable
 "k8ssandra" has been added to your repositories      
@@ -22,7 +22,7 @@ ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add k8ssandra https://he
 helm repo update
 ```
 
-*📃output*
+*📃 Output*
 ```
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
@@ -38,7 +38,7 @@ In Kubernetes, network ports and services are most often handled by an Ingress c
 helm repo add traefik https://helm.traefik.io/traefik
 ```
 
-*📃output*
+*📃 Output*
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add traefik https://helm.traefik.io/traefik
 "traefik" has been added to your repositories  
@@ -50,7 +50,7 @@ ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add traefik https://helm
 helm repo update
 ```
 
->*📃output*
+*📃 Output*
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
@@ -66,7 +66,7 @@ ec2-user@ip-172-31-5-5:
 helm install traefik traefik/traefik -f traefik.yaml
 ```
 
->*📃output*
+*📃 Output*
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik -f traefik.yaml
 NAME: traefik                                                                                                                                                    
@@ -91,7 +91,7 @@ Let's install our Cassandra by running a helm install of K8ssandra. We will inst
 helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
 ```
 
->*📃output*
+*📃 Output*
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
 NAME: k8ssandra
@@ -107,7 +107,7 @@ Verify everything is up running.  We need to wait till everything has running or
 watch kubectl get pods
 ```
 
->*📃output*
+*📃 Output*
 ```
 Every 2.0s: kubectl get pods                                                                     ip-172-31-9-15.eu-central-1.compute.internal: Tue Nov 17 14:20:55 2020
 NAME                                                READY   STATUS     RESTARTS   AGE                                                                   
