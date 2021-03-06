@@ -82,10 +82,10 @@ Output: `PGo8kROUgAJOa8vhjQrE49Lgruw7s32HCPyVvcfVmmACW8oUhfoO9A`
 **✅ Step 5: run basic CQL operations.**
 
 ```
-describe keyspaces;                                                                                                   
-use spring_petclinic;                                                                                                 
-describe tables;                                                                                     
-select * from petclinic_pet_by_owner; 
+describe keyspaces;
+use spring_petclinic;
+describe tables;
+select * from petclinic_pet_by_owner;
 ```
 
 ![image](https://user-images.githubusercontent.com/1742301/110218552-a0b27980-7eba-11eb-8576-f6680e05892a.png)
