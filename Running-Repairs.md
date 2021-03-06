@@ -41,3 +41,7 @@ On the repair job you just configured, click the _Run now_ button.
 Notice the repair job kicking off.
 
 For more reading on Reaper, visit [this link](https://medium.com/rahasak/orchestrate-repairs-with-cassandra-reaper-26094bdb59f6)
+
+## YOU ARE DONE!
+
+Amazing work! Now go to the github repo and [submit your assignment](https://github.com/datastaxdevs/k8ssandra-workshop/issues/new?assignees=HadesArchitect&labels=homework&template=homework-assignment.md&title=%5BHW%5D+%3CNAME%3E)! You did a good job so let us proof it with your "K8ssandra Workshop" achievement unlocked!
