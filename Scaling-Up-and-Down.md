@@ -25,13 +25,13 @@ This is the current number of cassandra nodes.  Next, we are going to scale up t
 
 While there are a few ways to make this change with Helm, we will edit a file as it's recommended way with k8s environment. 
 
-**Edit the file** `k8ssandra.yaml` and set the cluster size to `3`. Apply the changes.
+**Edit the file** `k8ssandra.yaml` and set the cluster size to `2`. Apply the changes.
 
 ```
 helm upgrade k8ssandra k8ssandra/k8ssandra -f k8ssandra.yaml
 ```
 
-Check the size again, it should be `size: 3` now
+Check the size again, it should be `size: 2` now
 ```
 helm get manifest k8ssandra | grep size
 ```
@@ -44,9 +44,7 @@ watch kubectl get pods
 
 **✅ Step 3: Scale the cluster down**
 
-Historically, one of the most difficult operations with Cassandra has been to scale down a cluster.  
-
-With K8ssandra's dynamic elasticity, it is now just as easy as scaling up.  Let's try it!
+Historically, one of the most difficult operations with Cassandra has been to scale down a cluster. With K8ssandra's dynamic elasticity, it is now just as easy as scaling up.  Let's try it!
 
 **Edit the file** `k8ssandra.yaml` and set the cluster size to `1`. Apply the changes.
 
