@@ -2,7 +2,7 @@
 
 **✅ Step 1: Monitor your system**
 
-Modern applications and systems require that you can monitor them. K8ssandra is no different and to that end provides us with built-in Grafana and Prometheus.
+K8ssandra takes monitoring and observability very seriously and provides us with built-in Grafana and Prometheus (but of course you can use external - batteries are included but swappable).
 
 To find the UI for Grafana and Prometheus use the links page in your instance and click on the corresponding Grafana and Prometheus. If running on a local kind cluster navigate to `<YOURADDRESS>:8080/prometheus/` and `<YOURADDRESS>:8080/grafana/` 
 
