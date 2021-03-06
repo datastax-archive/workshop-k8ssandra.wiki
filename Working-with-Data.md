@@ -57,9 +57,6 @@ Navigate to the petclinic link in your cloud instance page to interact with the 
 *Click the _add_ button and enter a new pet type.*
 ![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic4.png?raw=true)
 
-*Click the _delete_ button next to "bird".*
-![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/petclinic5.png?raw=true)
-
 To see the original app, the Pet Clinic app Github repo is [here](https://github.com/spring-petclinic/spring-petclinic-reactive). But, we have forked our own version for today. 
 
 **✅ Step 3: Retrieve K8ssandra superuser credentials.**
