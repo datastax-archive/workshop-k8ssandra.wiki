@@ -1,6 +1,6 @@
 ## 6. Running Repairs
 
-Repairs are a critical anti-entropy operation in Cassandra. In the past, there have been many custom solutions to manage them outside of your main Cassandra Installation. In K8ssandra, there is a tool called Reaper that eliminates the need for a custom solution. Just like K8ssandra makes Cassandra setup easy, Reaper makes configuration of repairs even easier.
+Repairs are a critical anti-entropy operation in Cassandra. In the past, there have been many custom solutions to manage them outside of your main Cassandra Installation. In K8ssandra, there is a tool called [Reaper](http://cassandra-reaper.io/) (contributed by Spotify) that eliminates the need for a custom solution. Just like K8ssandra makes Cassandra setup easy, Reaper makes configuration of repairs even easier.
 
 **✅ Step 1: Check the cluster’s health**
 
@@ -10,7 +10,7 @@ Navigate to your cloud instance link list and click on reaper or use the `http:/
 
 If you are running this locally then navigate to `repair.localhost:8080/webui/`
 
-Notice way that the nodes are displayed inside the datacenter for the cluster.
+Notice the way that the nodes are displayed inside the datacenter for the cluster.
 
 ![OK](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/Images/reaper1.png?raw=true)
 
