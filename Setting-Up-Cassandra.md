@@ -10,11 +10,16 @@ We will pull recipies from [https://helm.k8ssandra.io/](https://helm.k8ssandra.i
 helm repo add k8ssandra https://helm.k8ssandra.io/stable
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add k8ssandra https://helm.k8ssandra.io/stable
 "k8ssandra" has been added to your repositories      
 ```
+
+</details>
+<br>
 
 **✅ Step 2: Update `helm`** 
 
@@ -22,13 +27,17 @@ ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add k8ssandra https://he
 helm repo update
 ```
 
-*📃 Output*
-```
+<details> 
+  <summary>Click to show output 📃</summary>
+
+```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
 ...Successfully got an update from the "k8ssandra" chart repository                                                                                              
 Update Complete. ⎈Happy Helming!⎈                    
 ```
+</details>
+<br>
 
 **✅ Step 3: Add the repository to `Traefik`(leveraging Ingress)** 
 
