@@ -112,7 +112,9 @@ Let's install our Cassandra by running a helm install of K8ssandra. We will inst
 helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install -f k8ssandra.yaml k8ssandra k8ssandra/k8ssandra
 NAME: k8ssandra
@@ -121,6 +123,8 @@ NAMESPACE: default
 STATUS: deployed
 REVISION: 1
 ```
+</details>
+<br>
 
 Verify everything is up running.  We need to wait till everything has running or completed status before moving on. It may need up to **3 minutes** 
 
@@ -128,9 +132,11 @@ Verify everything is up running.  We need to wait till everything has running or
 watch kubectl get pods
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```
-Every 2.0s: kubectl get pods                                                                     ip-172-31-9-15.eu-central-1.compute.internal: Tue Nov 17 14:20:55 2020
+Every 2.0s: kubectl get pods
 NAME                                                READY   STATUS     RESTARTS   AGE                                                                   
 k8ssandra-cass-operator-7d5df6d49-kx7gk             1/1     Running    0          83s
 k8ssandra-dc1-default-sts-0                         0/2     Pending    0          65s
@@ -141,6 +147,8 @@ k8ssandra-reaper-operator-79fd5b4655-p8jc9          1/1     Running    0        
 prometheus-k8ssandra-kube-prometheus-prometheus-0   2/2     Running    1          77s
 traefik-746ff9cc4c-tpc56                            1/1     Running    0          72m   
 ```
+</details>
+<br>
 
 To exit `watch` use `Ctrl + C`
 
