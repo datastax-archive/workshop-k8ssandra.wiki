@@ -47,11 +47,15 @@ In Kubernetes, network ports and services are most often handled by an Ingress c
 helm repo add traefik https://helm.traefik.io/traefik
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add traefik https://helm.traefik.io/traefik
 "traefik" has been added to your repositories  
 ```
+</details>
+<br>
 
 **✅ Step 4: Update Helm as before**
 
@@ -59,7 +63,9 @@ ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo add traefik https://helm
 helm repo update
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm repo update
 Hang tight while we grab the latest from your chart repositories...                                                                                              
@@ -68,6 +74,8 @@ Hang tight while we grab the latest from your chart repositories...
 Update Complete. ⎈Happy Helming!⎈                                                                                                                                
 ec2-user@ip-172-31-5-5:
 ```
+</details>
+<br>
 
 **✅ Step 5: Install `traefik` with following configuration [traefik.values.yaml](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/traefik.yaml)**
 
@@ -75,7 +83,9 @@ ec2-user@ip-172-31-5-5:
 helm install traefik traefik/traefik -f traefik.yaml
 ```
 
-*📃 Output*
+<details> 
+  <summary>Click to show output 📃</summary>
+
 ```bash
 ec2-user@ip-172-31-5-5:~/kubernetes-workshop> helm install traefik traefik/traefik -f traefik.yaml
 NAME: traefik                                                                                                                                                    
@@ -85,6 +95,8 @@ STATUS: deployed
 REVISION: 1                                                                                                                                                      
 TEST SUITE: None    
 ```
+</details>
+<br>
 
 Check installation with `watch kubectl get pods`. When the pod is ready and running, open the traefik dashboard using URL `http://<YOURADDRESS>:9000/dashboard/`.
 
