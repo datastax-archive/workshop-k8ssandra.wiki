@@ -25,7 +25,7 @@ curl --location --request POST 'http://<YOURADDRESS>:8082/v2/schemas/namespaces'
 --header "x-cassandra-token: <YOURTOKEN>" \
 --header 'Content-Type: application/json' \
 --data '{
-    "name": "mynamespace"
+    "name": "myworld"
 }'
 ```
 
