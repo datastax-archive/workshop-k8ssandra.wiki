@@ -16,6 +16,19 @@ curl -L -X POST 'http://<YOURADDRESS>:8081/v1/auth' -H 'Content-Type: applicatio
 {"authToken":"<access-token>"}     
 ```
 
+**✅ Step 2: Access Document Data API**
+
+The Stargate document APIs provide a way schemaless way to store and interact with data inside of Cassandra. The first step is to create a namespace. That can be done with a request to the `/v2/schemas/namespaces` API:
+
+```
+curl --location --request POST 'http://<YOURADDRESS>:8082/v2/schemas/namespaces' \
+--header "x-cassandra-token: <YOURTOKEN>" \
+--header 'Content-Type: application/json' \
+--data '{
+    "name": "mynamespace"
+}'
+```
+
 **✅ Step 3: Get all namespaces**
 
 ```
