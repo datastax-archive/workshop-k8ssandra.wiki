@@ -77,7 +77,7 @@ ec2-user@ip-172-31-5-5:
 </details>
 <br>
 
-**✅ Step 5: Install `traefik` with following configuration [traefik.values.yaml](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/traefik.yaml)**
+**✅ Step 5: Install `traefik` with following configuration [traefik.yaml](https://github.com/datastaxdevs/k8ssandra-workshop/blob/main/traefik.yaml)**
 
 ```bash
 helm install traefik traefik/traefik -f traefik.yaml
