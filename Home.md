@@ -1,7 +1,7 @@
 Learn k8ssandra in three steps!
 
 1. Watch the renditions of the workshop on youtube
- * [DataStax workshop (March 2021)] (https://www.youtube.com/watch?v=GddqfK8JubA)
+ *  [DataStax workshop (March 2021)] (https://www.youtube.com/watch?v=GddqfK8JubA)
  *  [Kubecon EU 2021 (May 2021)](https://www.youtube.com/watch?v=mDHT-yBOUUs)
 2. Do the practice steps      **<-- YOU ARE HERE**
 3. Ask your questions ([chat](https://bit.ly/cassandra-workshop) or [forum](https://community.datastax.com))
